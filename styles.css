@@ -8,8 +8,8 @@
   --sage: #3d6b54;
   --emerald: #1e6b4f;
   --emerald-deep: #164c39;
-  --whatsapp: #128c7e;
-  --whatsapp-hover: #0e7368;
+  --whatsapp: #0a5c54;
+  --whatsapp-hover: #084940;
   --shadow: 0 18px 50px rgba(31, 42, 36, 0.12);
   --radius: 1.25rem;
   --header: 4.5rem;
@@ -143,6 +143,17 @@ p {
 
 .brand-meta {
   font-size: 0.75rem;
+  color: var(--muted);
+  line-height: 1.35;
+}
+
+.hero-subtitle {
+  margin: -0.35rem 0 1rem;
+  max-width: 36rem;
+  font-family: var(--font-serif);
+  font-size: clamp(1.15rem, 2.4vw, 1.45rem);
+  font-weight: 500;
+  line-height: 1.35;
   color: var(--muted);
 }
 
@@ -415,9 +426,16 @@ p {
   color: inherit;
 }
 
-.section-cta .section-head p,
+.section-cta .section-head p {
+  color: #f7f3ea;
+}
+
 .steps p {
-  color: rgba(247, 243, 234, 0.82);
+  color: #f7f3ea;
+}
+
+.section-cta .kicker {
+  color: #f7f3ea;
 }
 
 .steps {
@@ -680,9 +698,13 @@ p {
 @media (max-width: 900px) {
   .nav,
   .header-cta,
-  .hero-photo figcaption,
-  .brand-meta {
+  .hero-photo figcaption {
     display: none;
+  }
+
+  .brand-meta {
+    display: block;
+    max-width: 16rem;
   }
 
   .hero-grid,
